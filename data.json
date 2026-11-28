@@ -1,9 +1,9 @@
 {
   "travel": {
     "highlight": {
-      "value": "260,235 km",
+      "value": "277,816 km",
       "label": "Total Distance Traveled",
-      "detail": "That's <strong>6.49× around Earth's equator</strong> • <strong>67.7% of the way to the Moon!</strong>"
+      "detail": "That's <strong>6.93× around Earth's equator</strong> • <strong>72.3% of the way to the Moon!</strong>"
     },
     "sections": [
       {
@@ -40,7 +40,7 @@
               },
               {
                 "icon": "🏙️",
-                "value": "292",
+                "value": "314",
                 "label": "Indian Cities/Towns"
               }
             ]
@@ -55,15 +55,15 @@
             "cards": [
               {
                 "icon": "📅",
-                "value": "323",
+                "value": "343",
                 "label": "Days Traveling",
                 "detail": "Away from home, college, and work locations"
               },
               {
                 "icon": "⏱️",
-                "value": "397 days",
+                "value": "405 days",
                 "label": "Time in Motion",
-                "detail": "1.09 years spent traveling"
+                "detail": "1.11 years spent traveling"
               }
             ]
           }
@@ -77,14 +77,14 @@
             "cards": [
               {
                 "icon": "✈️",
-                "value": "119+",
+                "value": "131+",
                 "label": "Total Flights"
               },
               {
                 "icon": "🕐",
-                "value": "378 hrs",
+                "value": "405 hrs",
                 "label": "Flight Time",
-                "detail": "15 days, 18 hours in the air"
+                "detail": "16 days, 21 hours in the air"
               }
             ]
           }
@@ -100,10 +100,10 @@
               {
                 "featured": true,
                 "icon": "🚗",
-                "value": "6,298",
+                "value": "6,804",
                 "label": "Vehicle Trips",
-                "detail": "73,746 km • 195 days, 9 hours",
-                "detailFun": "That's almost 1.8× around the Earth!"
+                "detail": "78,618 km • 202 days, 8 hours",
+                "detailFun": "That's almost 2× around the Earth!"
               }
             ]
           },
@@ -112,15 +112,15 @@
             "cards": [
               {
                 "icon": "🛣️",
-                "value": "100",
+                "value": "104",
                 "label": "Road Trips",
-                "detail": "29,662 km • 47 days, 0 hours"
+                "detail": "31,445 km • 47 days, 11 hours"
               },
               {
                 "icon": "🚂",
-                "value": "420",
+                "value": "422",
                 "label": "Train Journeys",
-                "detail": "6,984 km • 9 days, 11 hours"
+                "detail": "7,012 km • 9 days, 12 hours"
               }
             ]
           }
@@ -134,15 +134,15 @@
             "cards": [
               {
                 "icon": "🚶",
-                "value": "2,200 km",
+                "value": "2,209 km",
                 "label": "Walking Distance",
-                "detail": "1,147 walks • 158 days, 7 hours"
+                "detail": "1,166 walks • 158 days, 10 hours"
               },
               {
                 "icon": "👟",
-                "value": "2.89M",
+                "value": "2.90M",
                 "label": "Estimated Steps",
-                "detail": "~109,991 calories burned"
+                "detail": "~110,463 calories burned"
               }
             ]
           }
