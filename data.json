@@ -174,9 +174,9 @@
   },
   "projects": {
     "highlight": {
-      "value": "1,606,938",
+      "value": "1,654,907",
       "label": "Lines of Code Added",
-      "detail": "<strong>116,634 removed</strong> • <strong>1,490,304 net</strong> across 86 repositories"
+      "detail": "<strong>117,982 removed</strong> • <strong>1,536,925 net</strong> across 96 repositories"
     },
     "sections": [
       {
@@ -187,19 +187,19 @@
               {
                 "stat": "repos",
                 "icon": "📦",
-                "value": "86",
+                "value": "96",
                 "label": "Repositories"
               },
               {
                 "stat": "commits",
                 "icon": "🔁",
-                "value": "1,225",
+                "value": "1,313",
                 "label": "Commits"
               },
               {
                 "stat": "contributions",
                 "icon": "📅",
-                "value": "1,295",
+                "value": "1,381",
                 "label": "Contributions",
                 "offset": 143
               },
@@ -216,36 +216,36 @@
     ],
     "languages": {
       "title": "Language Split",
-      "note": "Share of code by size across 86 repositories",
+      "note": "Share of code by size across 96 repositories",
       "items": [
         {
           "name": "JavaScript",
-          "percent": 45.4,
+          "percent": 47.7,
           "color": "#3987e5"
         },
         {
           "name": "HTML",
-          "percent": 17,
+          "percent": 16.2,
           "color": "#d95926"
         },
         {
           "name": "Python",
-          "percent": 14,
+          "percent": 13.4,
           "color": "#199e70"
         },
         {
-          "name": "TypeScript",
-          "percent": 6.6,
-          "color": "#d55181"
-        },
-        {
           "name": "CSS",
-          "percent": 6.6,
+          "percent": 6.8,
           "color": "#c98500"
         },
         {
+          "name": "TypeScript",
+          "percent": 6.1,
+          "color": "#d55181"
+        },
+        {
           "name": "Other",
-          "percent": 10.4,
+          "percent": 9.8,
           "color": "#7a8783"
         }
       ]
