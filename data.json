@@ -174,9 +174,9 @@
   },
   "projects": {
     "highlight": {
-      "value": "1,677,141",
+      "value": "1,712,055",
       "label": "Lines of Code Added",
-      "detail": "<strong>118,060 removed</strong> • <strong>1,559,081 net</strong> across 96 repositories"
+      "detail": "<strong>119,968 removed</strong> • <strong>1,592,087 net</strong> across 99 repositories"
     },
     "sections": [
       {
@@ -187,19 +187,19 @@
               {
                 "stat": "repos",
                 "icon": "📦",
-                "value": "96",
+                "value": "99",
                 "label": "Repositories"
               },
               {
                 "stat": "commits",
                 "icon": "🔁",
-                "value": "1,331",
+                "value": "1,384",
                 "label": "Commits"
               },
               {
                 "stat": "contributions",
                 "icon": "📅",
-                "value": "1,389",
+                "value": "1,440",
                 "label": "Contributions",
                 "offset": 143
               },
@@ -216,26 +216,26 @@
     ],
     "languages": {
       "title": "Language Split",
-      "note": "Share of code by size across 96 repositories",
+      "note": "Share of code by size across 99 repositories",
       "items": [
         {
           "name": "JavaScript",
-          "percent": 47.8,
+          "percent": 48.7,
           "color": "#3987e5"
         },
         {
           "name": "HTML",
-          "percent": 16.1,
+          "percent": 15.7,
           "color": "#d95926"
         },
         {
           "name": "Python",
-          "percent": 13.3,
+          "percent": 13.2,
           "color": "#199e70"
         },
         {
           "name": "CSS",
-          "percent": 6.8,
+          "percent": 6.7,
           "color": "#c98500"
         },
         {
@@ -245,7 +245,7 @@
         },
         {
           "name": "Other",
-          "percent": 9.8,
+          "percent": 9.5,
           "color": "#7a8783"
         }
       ]
